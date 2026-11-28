@@ -16,3 +16,5 @@ table { width: 100%; border-collapse: collapse; font-size: 15px; }
 th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
 footer { margin-top: 48px; font-size: 14px; color: var(--muted); }
 nav a { margin-right: 16px; }
+
+.btn { display: inline-block; background: var(--accent); color: #fff; text-decoration: none; font-weight: 600; padding: 12px 20px; border-radius: 12px; }

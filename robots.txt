@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /pro.html
+Sitemap: https://singhk089.github.io/batteryshare/sitemap.xml
