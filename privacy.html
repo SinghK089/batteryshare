@@ -14,9 +14,9 @@
 <header><img src="icon.png" alt=""><a href="index.html">BatteryShare</a></header>
 
 <h1>Privacy policy</h1>
-<p class="muted">Effective 11 October 2026. Applies to the BatteryShare apps for Android and Wear OS and the BatteryShare Rings watch face (together, "BatteryShare").</p>
+<p class="muted">Effective 4 December 2026. Applies to the BatteryShare apps for Android and Wear OS and the BatteryShare Rings watch face (together, "BatteryShare").</p>
 
-<div class="card"><strong>In short:</strong> BatteryShare only handles battery information about your own devices, so they can show it to each other. It doesn't use your location, contacts, files or messages, has no ads or analytics, and never sells or shares your data. You sign in with Google to use the app, and you can delete your account at any time.</div>
+<div class="card"><strong>In short:</strong> BatteryShare only handles battery information about your own devices, so they can show it to each other. It doesn't use your location, contacts, files or messages, has no analytics, and never sells your battery data. The free plan and the Pro trial show small ads from Google AdMob; BatteryShare Pro has no ads. You sign in with Google to use the app, and you can delete your account at any time.</div>
 
 <h2>What BatteryShare handles</h2>
 <table>
@@ -29,12 +29,16 @@
 <tr><td>Calendar events in the next day (only if you turn on "Before calendar events")</td><td>To remind you to charge an hour before an event with a place</td><td>Read on your phone only. Never stored or sent</td></tr>
 <tr><td>Your profile name and the avatar you pick (the name starts as your Google account name; you can change or clear it)</td><td>To show who's signed in, on all your devices</td><td>Your own devices and Google Firebase</td></tr>
 <tr><td>Google account email and a Firebase user ID</td><td>Required to use the app: keeps your devices together in your account</td><td>Google Firebase Authentication</td></tr>
+<tr><td>Advertising ID, approximate location, app interactions and diagnostics (free plan and Pro trial only)</td><td>Collected by Google AdMob to show and measure ads</td><td>Google AdMob, under <a href="https://policies.google.com/technologies/partner-sites">Google's policies</a>. Not collected once you have Pro</td></tr>
 </table>
 
 <h2>How it is shared</h2>
 <p><strong>Between your phone and watch</strong>, BatteryShare uses Bluetooth when they're near each other and Google's Wear OS Data Layer service (encrypted) when they're apart. This data stays within your own devices.</p>
 <p><strong>Cloud sync.</strong> You sign in with Google to use BatteryShare. The data above is stored in Google Firebase (Cloud Firestore) under your account, so your other devices, such as a tablet, can see it. Security rules let only your account read or change it. Data is encrypted in transit (TLS) and at rest by Google. Google's processing is covered by the <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</p>
-<p>BatteryShare does <strong>not</strong> sell data, share it with third parties, use it for advertising, or include advertising or analytics SDKs.</p>
+<p>BatteryShare does <strong>not</strong> sell data or share your battery data with third parties, and includes no analytics SDKs. The only third-party SDK that handles data for its own purposes is Google AdMob, described next.</p>
+
+<h2>Ads</h2>
+<p>The free plan and the Pro trial show a small banner ad from Google AdMob at the bottom of the app. AdMob uses your device's advertising ID, and may collect approximate location, app interactions and diagnostics, to choose and measure ads. Your battery data, device names and account details are never sent to AdMob. BatteryShare Pro shows no ads and loads no ad code. You can reset or opt out of personalised ads in your Android settings (Settings → Google → Ads). In the EEA, UK and Switzerland the app asks for your consent first and lets you change it later in <em>Privacy → Ad privacy choices</em>.</p>
 
 <h2>Watch face</h2>
 <p>The BatteryShare watch face contains no code and collect no data. They only display information on your watch, including complication data you choose (from BatteryShare or other apps), which never leaves the watch through the face.</p>
